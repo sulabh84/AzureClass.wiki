@@ -2,6 +2,8 @@
 PowerShell:
    Install: 
       brew install powershell
+   Enter powerShell CLI:
+      pwsh
    Check Azure package installed on powershell:
       Get-Module -Name Az -ListAvailable
    Install Azure package:
