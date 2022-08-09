@@ -8,6 +8,8 @@ PowerShell:
       Get-Module -Name Az -ListAvailable
    Install Azure package:
       Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force
+   Connect to Azure Account:
+      Connect-AzAccount
 
 ```
       
