@@ -27,5 +27,10 @@
       Encryption at rest with platform-managed key
       Encryption at rest with customer-managed key
       Double encryption with platform-managed key and customer-managed key
+ Networking:
+   load balancing option:
+      None
+      Azure load balancer
+      Application gateway
 ```
       
