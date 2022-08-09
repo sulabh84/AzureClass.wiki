@@ -1,5 +1,5 @@
+### PowerShell
 ```
-PowerShell:
    Install: 
       brew install powershell
    Enter powerShell CLI:
@@ -10,6 +10,10 @@ PowerShell:
       Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force
    Connect to Azure Account:
       Connect-AzAccount
+
+```
+### Azure Virtual Machine
+```
 
 ```
       
