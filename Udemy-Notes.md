@@ -14,6 +14,7 @@
 ```
 ### Azure Virtual Machine
 ```
-
+   Create a Resource -> Compute -> Virtual Machine
+   
 ```
       
