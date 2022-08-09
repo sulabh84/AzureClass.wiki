@@ -15,6 +15,10 @@
 ### Azure Virtual Machine
 ```
    Create a Resource -> Compute -> Virtual Machine
-   
+   Availability 
+      No infrastructure redundancy required
+      Availability Zones
+      Virtual Machine Scale Set
+      Availability Set
 ```
       
