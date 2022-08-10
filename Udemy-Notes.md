@@ -35,6 +35,13 @@
  Templates:
    We can download template while creating VM on Azure portal and we can use it to create script
 ```
+#### Azure Virtual Machine - PowerShell
+```
+You can open PowerShell on Azure portal or go to shell.azure.com
+Commands to create VM via PowerShell:
+
+```
+
 ### Azure Resource Manager (ARM)
 ```
   It is responsible to create resources
