@@ -37,12 +37,20 @@
 ```
 #### Azure Virtual Machine - PowerShell
 ```
-You can open PowerShell on Azure portal or go to shell.azure.com or on local install version
+You can open PowerShell on Azure portal or go to shell.azure.com
 Commands to create VM via PowerShell:
   Create a resource Group:
     > New-AzResourceGroup -Name pwrsgroup -Location 'EastUS'
   Create new VM: (Default windows 2016 image it uses)
     > New-AzVM -ResouceGroupName 'pwrsgroup' -Location 'EastUS' -Name 'pwrsdemo' -PublicIpAddressName 'myPublicIP' -OpenPort 80,443,3389 
+
+local installed version:
+  Login to Azure account:
+    > Connect-AzAccount
+  List all existing VMs:
+    > Get-AzVm
+  
+
 ```
 
 ### Azure Resource Manager (ARM)
