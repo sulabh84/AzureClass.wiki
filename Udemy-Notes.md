@@ -37,9 +37,11 @@
 ```
 #### Azure Virtual Machine - PowerShell
 ```
-You can open PowerShell on Azure portal or go to shell.azure.com
+You can open PowerShell on Azure portal or go to shell.azure.com or on local install version
 Commands to create VM via PowerShell:
-
+  Create a resource Group:
+    > New-AzResourceGroup -Name pwrsgroup -Location 'EastUS'
+  
 ```
 
 ### Azure Resource Manager (ARM)
