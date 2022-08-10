@@ -33,4 +33,11 @@
       Azure load balancer
       Application gateway
 ```
-      
+### Azure Resource Manager (ARM)
+```
+  It is responsible to create resources
+  Azure portal            -> Azure Resource Manager -> 
+  Azure CLI        -> SDK -> Azure Resource Manager -> } Data Store/Web App/Virtual Machine/Service Management
+  Azure PowerShell -> SDK -> Azure Resource Manager ->
+  REST Clients            -> Azure Resource Manager -> 
+```
