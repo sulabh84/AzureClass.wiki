@@ -32,6 +32,8 @@
       None
       Azure load balancer
       Application gateway
+ Templates:
+   We can download template while creating VM on Azure portal and we can use it to create script
 ```
 ### Azure Resource Manager (ARM)
 ```
