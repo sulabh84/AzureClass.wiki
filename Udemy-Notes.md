@@ -49,6 +49,8 @@ local installed version:
     > Connect-AzAccount
   List all existing VMs:
     > Get-AzVm
+  Create new VM: (Default windows 2016 image it uses)
+    > New-AzVM -ResouceGroupName 'pwrsgroup' -Location 'EastUS' -Name 'pwrsdemo' -VirtualNetworkName 'myNewVNet' -SubnetName 'default' -SecurityGroupName 'mynewNSG'  -PublicIpAddressName 'myPublicIP' -OpenPort 80,3389 
   
 
 ```
