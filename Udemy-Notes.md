@@ -42,7 +42,7 @@ Commands to create VM via PowerShell:
   Create a resource Group:
     > New-AzResourceGroup -Name pwrsgroup -Location 'EastUS'
   Create new VM:
-    > New-AzVM -ResouceGroupName 'pwrsgroup' -Location 'EastUS' -Name 'pwrsdemo' -PublicIpAddressName 'myPublicIP' 
+    > New-AzVM -ResouceGroupName 'pwrsgroup' -Location 'EastUS' -Name 'pwrsdemo' -PublicIpAddressName 'myPublicIP' -OpenPort 80,443,3389 
 ```
 
 ### Azure Resource Manager (ARM)
