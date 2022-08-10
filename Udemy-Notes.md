@@ -41,7 +41,8 @@ You can open PowerShell on Azure portal or go to shell.azure.com or on local ins
 Commands to create VM via PowerShell:
   Create a resource Group:
     > New-AzResourceGroup -Name pwrsgroup -Location 'EastUS'
-  
+  Create new VM:
+    > New-AzVM -ResouceGroupName 'pwrsgroup' -Location 'EastUS' -Name 'pwrsdemo' -PublicIpAddressName 'myPublicIP' 
 ```
 
 ### Azure Resource Manager (ARM)
