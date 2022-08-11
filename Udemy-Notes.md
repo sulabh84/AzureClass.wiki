@@ -72,3 +72,9 @@ Commands to create VM via PowerShell:
   Azure PowerShell -> SDK -> Azure Resource Manager ->
   REST Clients            -> Azure Resource Manager -> 
 ```
+### Questions:
+```
+Q: What is the default VM size that Azure wants to use when you create a VM?
+A: Standard DS1
+
+```
