@@ -55,7 +55,26 @@ local installed version:
     > Stop-AzVm -Name 'pwrsdemo' -SecurityGroupName 'mynewNSG'
 
 ```
+#### Azure Virtual Machine - BASH-CLI
+```
+You can open BASH on Azure portal or go to shell.azure.com
+Commands to create VM via PowerShell:
+  Create a resource Group:
+    > az group create --name cligroup --location eastus
+  Create new VM: (Default windows 2016 image it uses)
+    > az vm create --resource-group cligroup --name aznewvm2 --image win2016datacenter --admin-name aztestuser
 
+local installed version:
+  Login to Azure account:
+    > Connect-AzAccount
+  List all existing VMs:
+    > Get-AzVm
+  Create new VM: (Default windows 2016 image it uses)
+    > New-AzVM -ResouceGroupName 'pwrsgroup' -Location 'EastUS' -Name 'pwrsdemo' -VirtualNetworkName 'myNewVNet' -SubnetName 'default' -SecurityGroupName 'mynewNSG'  -PublicIpAddressName 'myPublicIP' -OpenPort 80,3389 
+  Stop the VM:
+    > Stop-AzVm -Name 'pwrsdemo' -SecurityGroupName 'mynewNSG'
+
+```
 ### Azure Resource Manager (ARM)
 ```
   It is responsible to create resources
