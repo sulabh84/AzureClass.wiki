@@ -79,6 +79,10 @@ Commands to create VM via PowerShell:
 ```
 Create Web app by going:
   > Create Resource -> Web App
+  Select a Runtime Stack or language like java/.net/php etc
+  Select operating system
+  Select region where your app will be deployed
+  Select App Service plan -> pricing
 ```
 
 ### Questions:
