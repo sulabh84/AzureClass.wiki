@@ -75,6 +75,11 @@ Commands to create VM via PowerShell:
 ### IAAS/PAAS/SAAS
 ![IAAS/PAAS/SAAS](https://user-images.githubusercontent.com/31788288/184466935-498baff4-261a-4c71-ad6a-d04a90f21027.png)
 
+### Azure Web App
+```
+
+```
+
 ### Questions:
 ```
 Q: What is the default VM size that Azure wants to use when you create a VM?
