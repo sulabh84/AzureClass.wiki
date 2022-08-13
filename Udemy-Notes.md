@@ -77,7 +77,8 @@ Commands to create VM via PowerShell:
 
 ### Azure Web App
 ```
-
+Create Web app by going:
+  > Create Resource -> Web App
 ```
 
 ### Questions:
