@@ -84,6 +84,9 @@ Create Web app by going:
   Select region where your app will be deployed
   Select App Service plan -> pricing
   Zone Redundancy- Minimum app service plan instance count will be three
+  Deployment-
+    Enable GitHub Actions to continuously deploy your app
+    
 ```
 
 ### Questions:
