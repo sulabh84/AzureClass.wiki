@@ -86,7 +86,11 @@ Create Web app by going:
   Zone Redundancy- Minimum app service plan instance count will be three
   Deployment-
     Enable GitHub Actions to continuously deploy your app
-    
+  Monitoring- 
+    Enable application insights
+  Tags-
+    metadata about your application 
+  
 ```
 
 ### Questions:
