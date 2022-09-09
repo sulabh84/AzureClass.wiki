@@ -126,6 +126,20 @@ Two important component of Web App:
       Settings - backups
           available standard and higher
           periodic snapshot option available
+      Settings - Configuration
+          application settings
+            write configurations like db url based on environments
+            can create connection strings
+          general settings
+            stack: we can change language like .Net to java etc
+            platform: 32 bit or 64 bit
+            change TLS version
+            change http version to be supported
+            Debugging: remote debugging can be switched on/off
+          default documents
+          path mappings
+            can manage url path mapping to apps
+            we redirect url path to some other url path 
           
 Visual Studio Code:
   Create app on Visual studio code
