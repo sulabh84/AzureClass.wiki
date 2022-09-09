@@ -121,7 +121,11 @@ Two important component of Web App:
           available standard and higher
           periodic snapshot option available
           
-    
+Visual Studio Code:
+  Create app on Visual studio code
+  go to deployment -> web app -> select you app -> azure account
+  it will deploy the app directly/automatically
+      
         
       
     
