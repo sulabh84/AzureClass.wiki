@@ -106,6 +106,10 @@ Two important component of Web App:
         Manual deployment
           External git, OneDrive, Dropbox
           FTP also available
+      Deployment - Deployment slots
+        it is not available for standard plan
+        we can create DEV / PPE / PROD environment for app deployment
+        we can select the DEV / PPE / PROD slot while deployment 
       Settings - Scale up (app service plan)
           can change the hardware (cpu and memory)
           require a reboot
