@@ -121,10 +121,10 @@ Two important component of Web App:
           we are going to charged for 3 instaces
           if there are multiple app in same app service plan then all of them will be scaled
           standard plan has autoscale facility
-      Settings - TTLS/SSL
+      Settings - TLS/SSL
           not available in basic plan
           we can provide own certificate for own domain setup
-          
+          buy certificate
       Settings - backups
           available standard and higher
           periodic snapshot option available
