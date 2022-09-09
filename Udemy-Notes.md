@@ -108,8 +108,10 @@ Two important component of Web App:
           FTP also available
       Deployment - Deployment slots
         it is not available for standard plan
-        we can create DEV / PPE / PROD environment for app deployment
-        we can select the DEV / PPE / PROD slot while deployment 
+        we can create DEV / PPE / PROD environment for app deployment by clicking on add slot
+        we can select the DEV / PPE / PROD slot while deployment
+        we can move deployment from staging to prod by clicking on swap option 
+        we can setup setting based on slots like db url based on env like staging/prod
       Settings - Scale up (app service plan)
           can change the hardware (cpu and memory)
           require a reboot
