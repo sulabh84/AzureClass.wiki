@@ -105,6 +105,22 @@ Two important component of Web App:
           github, bitbucket, Local git, azure repos
         Manual deployment
           External git, OneDrive, Dropbox
+          FTP also available
+      Settings - Scale up (app service plan)
+          can change the hardware (cpu and memory)
+          require a reboot
+          no interruption to the service since its a rolling upgrade
+      Settings - Scale out (app service plan)
+          in basic plan we can manually increase up to 3 instances of the app
+          we are going to charged for 3 instaces
+          if there are multiple app in same app service plan then all of them will be scaled
+          standard plan has autoscale facility
+      Settings - SSL
+          not available in basic plan
+      Settings - backups
+          available standard and higher
+          periodic snapshot option available
+          
     
         
       
