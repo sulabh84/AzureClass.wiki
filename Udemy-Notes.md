@@ -91,6 +91,24 @@ Create Web app by going:
   Tags-
     metadata about your application 
   
+Two important component of Web App:
+  app service plan (serverfarms)
+    we can deploy multiple app service(site) in same app service plan
+  app service (site)
+    go to resource
+      Overview:
+        URL is shown for the web site
+        FTP for deployment and login
+        Some insight of the application like http codes, number of req coming/out going etc
+      Deployment - Deployment center 
+        Continuous deployment 
+          github, bitbucket, Local git, azure repos
+        Manual deployment
+          External git, OneDrive, Dropbox
+    
+        
+      
+    
 ```
 
 ### Questions:
