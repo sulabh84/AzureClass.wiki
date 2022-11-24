@@ -20,5 +20,3 @@ Author: Santiago Fernández Muñoz
      Network interface
 ```
 
-  
-```
