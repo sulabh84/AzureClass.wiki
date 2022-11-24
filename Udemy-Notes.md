@@ -1,3 +1,9 @@
+## Reference
+```
+Course Name: AZ-204 Developing Solutions for Microsoft Azure - 2022
+Author: Scott Duffy
+```
+
 ### PowerShell
 ```
    Install: 
